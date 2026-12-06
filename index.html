@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#8ecbff">
+<title>Portofolio Aprilia Sari</title>
+<style>
+:root{--blue:#69b8f5;--deep:#286ca8;--pale:#eaf7ff;--ink:#24445f;--pink:#ffd9e9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Trebuchet MS",Arial,sans-serif;color:var(--ink);background:linear-gradient(135deg,#eaf7ff,#f6fbff 48%,#e4f4ff)}
+header{padding:18px 7%;display:flex;justify-content:space-between;align-items:center;gap:16px;position:sticky;top:0;background:#ffffffdf;backdrop-filter:blur(10px);z-index:5;border-bottom:1px solid #d6edff}
+.logo{font-weight:900;color:var(--deep);font-size:1.1rem}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:var(--deep);text-decoration:none;font-weight:700;font-size:.93rem}
+main{max-width:1050px;margin:auto;padding:34px 20px 70px}.hero{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:28px;padding:32px;border-radius:30px;background:linear-gradient(135deg,#b9e3ff,#e8f6ff);box-shadow:0 14px 35px #5b9bca22;position:relative;overflow:hidden}
+.hero:after{content:"✦  ♡  ✿";position:absolute;right:18px;top:10px;color:#fff;font-size:2rem;opacity:.8;letter-spacing:8px}
+.tag{display:inline-block;background:#fff;color:var(--deep);padding:8px 14px;border-radius:30px;font-size:.82rem;font-weight:800}
+h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.02;margin:15px 0;color:#205f98}h1 span{color:#f17eae}.hero p{font-size:1.08rem;line-height:1.7;max-width:520px}
+.photo-wrap{justify-self:center;position:relative}.photo-wrap:before{content:"";position:absolute;inset:-12px;border:3px dashed #fff;border-radius:35px;transform:rotate(5deg)}
+.profile{width:min(100%,285px);height:355px;object-fit:cover;border-radius:28px;border:7px solid white;box-shadow:0 12px 28px #3978a744;position:relative;background:#d5edff}
+section{margin-top:34px}.section-title{text-align:center;margin-bottom:20px}.section-title h2{color:var(--deep);font-size:1.8rem;margin:0 0 7px}.section-title p{margin:0;color:#6687a1}
+.card{background:#ffffffdf;border:1px solid #d9efff;border-radius:24px;padding:24px;box-shadow:0 10px 28px #5b9bca14}
+.info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.info{padding:15px;border-radius:17px;background:var(--pale)}.info small{display:block;color:#6b91ad;font-weight:700;margin-bottom:5px}.info strong{font-size:1.02rem;overflow-wrap:anywhere}
+.goal{display:grid;grid-template-columns:1fr 1fr;gap:15px}.goal article{padding:22px;border-radius:20px;background:linear-gradient(135deg,#e6f5ff,#fdf2f8)}.goal .emoji{font-size:2rem}.goal h3{margin:8px 0;color:var(--deep)}
+.upload-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}.upload{display:inline-flex;align-items:center;gap:8px;background:#e4f3ff;border:1px dashed #79bce9;color:#286ca8;padding:11px 15px;border-radius:14px;font-weight:800;cursor:pointer}.upload input{display:none}.hint{font-size:.85rem;color:#6c8ba4;line-height:1.55}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.gallery figure{margin:0;background:#f1f9ff;padding:9px;border-radius:18px;min-width:0}.gallery img{width:100%;height:190px;object-fit:cover;border-radius:13px;background:#d8edff}.gallery figcaption{text-align:center;font-size:.85rem;font-weight:700;padding:8px 3px 2px}
+.quote{text-align:center;background:linear-gradient(135deg,#c5e7ff,#f9e9f2);padding:30px;border-radius:25px}.quote blockquote{font-size:clamp(1.15rem,3vw,1.65rem);font-weight:800;line-height:1.5;margin:0 auto 10px;max-width:700px;color:#286ca8}.quote p{margin:0;color:#64849c}
+button{border:0;background:#286ca8;color:#fff;padding:12px 17px;border-radius:14px;font-weight:800;cursor:pointer}button:hover,.upload:hover{filter:brightness(.97);transform:translateY(-1px)}.danger{background:#f08ab3}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+footer{text-align:center;padding:24px;color:#6687a1;font-size:.9rem}
+@media(max-width:720px){header{align-items:flex-start;flex-direction:column}nav{gap:12px}.hero{grid-template-columns:1fr;text-align:center;padding:26px 18px}.hero p{margin-left:auto;margin-right:auto}.photo-wrap{grid-row:1}.profile{height:300px;width:230px}.info-grid,.goal{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.gallery img{height:150px}}
+@media(max-width:420px){.gallery{grid-template-columns:1fr}.gallery img{height:220px}}
+</style>
+</head>
+<body>
+<header><div class="logo">♡ APRILIA'S PORTFOLIO</div><nav><a href="#profil">Profil</a><a href="#tentang">Tentang</a><a href="#karya">Galeri Karya</a><a href="#motivasi">Motivasi</a></nav></header>
+<main>
+<section class="hero" id="profil">
+<div><span class="tag">✨ PORTOFOLIO PRIBADI ✨</span><h1>Hai, aku <span>Aprilia Sari!</span></h1><p>Selamat datang di portofolio pribadiku. Ini adalah tempat untuk mengenal diriku, melihat impianku, dan menyimpan hasil karya editanku.</p><div class="upload-row" style="justify-content:center"><label class="upload">📷 Ganti foto profil<input id="profileUpload" type="file" accept="image/*"></label></div><p class="hint">Pilih foto dari perangkatmu. Foto akan tersimpan di browser ini.</p></div>
+<div class="photo-wrap"><img id="profilePhoto" class="profile" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='400'%3E%3Crect fill='%23eaf6ff' width='300' height='400'/%3E%3Ccircle fill='%23b8e1ff' cx='150' cy='130' r='70'/%3E%3Crect fill='%23b8e1ff' x='90' y='210' width='120' height='150' rx='20'/%3E%3Ctext x='150' y='390' text-anchor='middle' fill='%234fa3d1' font-size='16'%3EFoto Profil%3C/text%3E%3C/svg%3E" alt="Foto profil Aprilia Sari"></div>
+</section>
+<section id="tentang"><div class="section-title"><h2>🌷 Tentang Aku</h2><p>Sedikit cerita tentang diriku</p></div><div class="card"><div class="info-grid">
+<div class="info"><small>Nama</small><strong>Aprilia Sari</strong></div>
+<div class="info"><small>NISN</small><strong>0107790627</strong></div>
+<div class="info"><small>Jenis Kelamin</small><strong>Perempuan</strong></div>
+<div class="info"><small>Agama</small><strong>Islam</strong></div>
+<div class="info"><small>Asal Sekolah</small><strong>SMPN 47 Batam</strong></div>
+<div class="info"><small>Hobi</small><strong>Olahraga 🏃‍♀️</strong></div>
+</div></div></section>
+<section><div class="section-title"><h2>💙 Impian & Kesukaan</h2><p>Hal yang membuatku semangat</p></div><div class="goal">
+<article><div class="emoji">🩺</div><h3>Cita-cita: Dokter</h3><p>Aku ingin menjadi dokter, membantu orang lain, dan memberikan manfaat bagi banyak orang.</p></article>
+<article><div class="emoji">🏅</div><h3>Hobi: Olahraga</h3><p>Berolahraga membuat tubuh sehat, pikiran segar, dan mengajarkanku untuk terus berusaha.</p></article>
+</div></section>
+<section id="karya"><div class="section-title"><h2>🖼️ Galeri Hasil Editanku</h2><p>Tambahkan foto hasil editan atau karya favoritmu sendiri</p></div><div class="card"><div class="gallery" id="gallery">
+<figure><img alt="Tempat foto karya 1" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='250'%3E%3Crect width='100%25' height='100%25' fill='%23dff1ff'/%3E%3Ctext x='50%25' y='48%25' text-anchor='middle' font-size='25' fill='%23286ca8'%3EFoto Karya 1%3C/text%3E%3Ctext x='50%25' y='62%25' text-anchor='middle' font-size='16' fill='%236b91ad'%3EUpload fotomu%3C/text%3E%3C/svg%3E"><figcaption>Karya pertama</figcaption></figure>
+<figure><img alt="Tempat foto karya 2" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='250'%3E%3Crect width='100%25' height='100%25' fill='%23eaf7ff'/%3E%3Ctext x='50%25' y='48%25' text-anchor='middle' font-size='25' fill='%23286ca8'%3EFoto Karya 2%3C/text%3E%3Ctext x='50%25' y='62%25' text-anchor='middle' font-size='16' fill='%236b91ad'%3EUpload fotomu%3C/text%3E%3C/svg%3E"><figcaption>Karya kedua</figcaption></figure>
+<figure><img alt="Tempat foto karya 3" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='250'%3E%3Crect width='100%25' height='100%25' fill='%23fceaf3'/%3E%3Ctext x='50%25' y='48%25' text-anchor='middle' font-size='25' fill='%23286ca8'%3EFoto Karya 3%3C/text%3E%3Ctext x='50%25' y='62%25' text-anchor='middle' font-size='16' fill='%236b91ad'%3EUpload fotomu%3C/text%3E%3C/svg%3E"><figcaption>Karya ketiga</figcaption></figure>
+</div><div class="upload-row"><label class="upload">＋ Tambah foto karya<input id="galleryUpload" type="file" accept="image/*" multiple></label><button class="danger" id="clearGallery" type="button">Hapus foto galeri</button></div><p class="hint">Kamu bisa memilih beberapa foto sekaligus. Foto yang dipilih akan tampil di galeri dan tersimpan di browser ini.</p></div></section>
+<section id="motivasi"><div class="section-title"><h2>🌈 Kata-kata Motivasi</h2><p>Untuk mengingatkan diri agar terus melangkah</p></div><div class="quote"><blockquote>“Jangan takut berjalan pelan, takutlah jika berhenti melangkah. Setiap usaha kecil hari ini adalah bagian dari impian besar esok hari.”</blockquote><p>Terus belajar, berdoa, dan percaya pada proses. Kamu pasti bisa! 💗</p></div></section>
+<section><div class="card"><h3 style="margin-top:0;color:#286ca8">💾 Simpan portofolio</h3><p>Setelah mengganti foto profil atau menambah karya, unduh ulang file HTML agar foto terbaru ikut tersimpan di file yang baru.</p><div class="actions"><button id="downloadHtml" type="button">⬇ Unduh HTML terbaru</button><button class="danger" id="resetAll" type="button">Reset foto</button></div><p class="hint">Catatan: pilihan foto juga disimpan pada browser/perangkat ini. Tombol unduh membuat salinan HTML baru yang membawa foto-foto pilihanmu.</p></div></section>
+</main>
+<footer>Dibuat dengan 💙 oleh Aprilia Sari · Tetap semangat meraih cita-cita!</footer>
+<script>
+const profile=document.getElementById('profilePhoto');
+const gallery=document.getElementById('gallery');
+const profileInput=document.getElementById('profileUpload');
+const galleryInput=document.getElementById('galleryUpload');
+const defaultProfile=profile.src;
+function readImage(file){return new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=reject;r.readAsDataURL(file)})}
+function saveState(){try{localStorage.setItem('aprilia-profile',profile.src);localStorage.setItem('aprilia-gallery',JSON.stringify([...gallery.querySelectorAll('img')].map((img,i)=>({src:img.src,caption:img.nextElementSibling?.textContent||`Karya ${i+1}`}))));}catch(e){alert('Penyimpanan browser penuh. Silakan unduh HTML terbaru agar foto tetap tersimpan.');}}
+function makeFigure(src,caption){const fig=document.createElement('figure');const img=document.createElement('img');img.src=src;img.alt=caption;const cap=document.createElement('figcaption');cap.textContent=caption;fig.append(img,cap);return fig}
+try{const p=localStorage.getItem('aprilia-profile');if(p)profile.src=p;const g=JSON.parse(localStorage.getItem('aprilia-gallery')||'[]');if(g.length){gallery.innerHTML='';g.forEach((x,i)=>gallery.append(makeFigure(x.src,x.caption||`Karya ${i+1}`)));}}catch(e){}
+profileInput.addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;profile.src=await readImage(f);saveState();e.target.value='';});
+galleryInput.addEventListener('change',async e=>{for(const f of e.target.files){if(!f.type.startsWith('image/'))continue;const src=await readImage(f);gallery.append(makeFigure(src,`Hasil editan ${gallery.children.length+1}`));}saveState();e.target.value='';});
+document.getElementById('clearGallery').addEventListener('click',()=>{gallery.innerHTML='';saveState();});
+document.getElementById('resetAll').addEventListener('click',()=>{if(!confirm('Kembalikan foto profil dan kosongkan galeri?'))return;profile.src=defaultProfile;gallery.innerHTML='';localStorage.removeItem('aprilia-profile');localStorage.removeItem('aprilia-gallery');});
+document.getElementById('downloadHtml').addEventListener('click',()=>{const clone=document.documentElement.cloneNode(true);const originalImgs=[...document.querySelectorAll('img')];const clonedImgs=[...clone.querySelectorAll('img')];originalImgs.forEach((img,i)=>{if(clonedImgs[i])clonedImgs[i].setAttribute('src',img.src)});const blob=new Blob(['<!DOCTYPE html>\\n'+clone.outerHTML],{type:'text/html;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='Portofolio-Aprilia-Sari.html';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
+</script>
+</body>
+</html>
+ 
